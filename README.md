@@ -27,7 +27,7 @@ Early prototype (0.1.0). The checks are intentionally simple and transparent. A 
 ## Install locally
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/contribmap.git
+git clone https://github.com/qeleposhialvin-ai/Contribmap.git
 cd contribmap
 python -m pip install -e .
 ```
@@ -116,3 +116,10 @@ Please do not submit private code or confidential repository contents in an issu
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Project documentation
+
+- [Project Overview](docs/PROJECT_OVERVIEW.md)
+- [Development Roadmap](docs/ROADMAP.md)
+- [First Audit Example](docs/examples/first-audit.md)
+- [Demonstration Guide](docs/DEMO.md)
